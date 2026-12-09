@@ -4,7 +4,7 @@
 This repository serves as a DOCUMENTATION for the Yearlong Programming Project.
 
 ## 📂 Repository Structure
-- `/data` → Contains sample JSON datasets you can choose from.
+- `/data` → Contains the Attendance Data
 - `/docs` → Place your project proposal and related documentation here.
 - `README.md` → Basic introduction to your project.
 
